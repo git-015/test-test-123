@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\Exam17\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\autorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\autorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\models\\amakarovexam3context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\models\\amakarovexam3context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\my\\mytextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\my\\mytextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\ordercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\tovarcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\tovarcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\my\\mybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\my\\mybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\tovarcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\tovarcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\myformheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\myformheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\myformheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\myformheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\forms\\autorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\forms\\autorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\my\\mycombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\my\\mycombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|c:\\users\\admin\\source\\repos\\exam17\\exam17\\ui\\my\\mylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685108D4-831A-4811-A213-8267E9ECEEAA}|Exam17\\Exam17.csproj|solutionrelative:exam17\\ui\\my\\mylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyTextBox.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyTextBox.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\My\\MyTextBox.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyTextBox.cs",
+              "RelativeToolTip": "Exam17\\UI\\My\\MyTextBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:01:31.138Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderForm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\OrderForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\OrderForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\OrderForm.cs",
+              "RelativeToolTip": "Exam17\\Forms\\OrderForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:24:27.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\OrderForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\OrderForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\OrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\Forms\\OrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:21:59.639Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Program.cs",
+              "RelativeDocumentMoniker": "Exam17\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Program.cs",
+              "RelativeToolTip": "Exam17\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:12:52.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AMakarovExam3Context.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Models\\AMakarovExam3Context.cs",
+              "RelativeDocumentMoniker": "Exam17\\Models\\AMakarovExam3Context.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Models\\AMakarovExam3Context.cs",
+              "RelativeToolTip": "Exam17\\Models\\AMakarovExam3Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:05:15.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\OrderCard.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\OrderCard.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\UI\\OrderCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:03:14.507Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditForm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\EditForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\EditForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\EditForm.cs",
+              "RelativeToolTip": "Exam17\\Forms\\EditForm.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:38:02.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MyFormHeader.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\MyFormHeader.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\MyFormHeader.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\MyFormHeader.cs",
+              "RelativeToolTip": "Exam17\\UI\\MyFormHeader.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:31:33.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyFormHeader.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\MyFormHeader.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\MyFormHeader.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\MyFormHeader.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\UI\\MyFormHeader.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:31:10.6Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TovarCard.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\TovarCard.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\TovarCard.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\TovarCard.cs",
+              "RelativeToolTip": "Exam17\\UI\\TovarCard.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAASwCIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:08:19.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AutorizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\AutorizationForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\AutorizationForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\AutorizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\Forms\\AutorizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:55:48.667Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\EditForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\EditForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\Forms\\EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:05:21.095Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TovarCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\TovarCard.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\TovarCard.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\TovarCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\UI\\TovarCard.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:43:28.527Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyButton.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyButton.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\My\\MyButton.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyButton.cs",
+              "RelativeToolTip": "Exam17\\UI\\My\\MyButton.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:59:31.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderCard.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\OrderCard.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\OrderCard.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\OrderCard.cs",
+              "RelativeToolTip": "Exam17\\UI\\OrderCard.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:16:16.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Exam17\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAANIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:32:51.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:30:23.763Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyForm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MyForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\MyForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MyForm.cs",
+              "RelativeToolTip": "Exam17\\Forms\\MyForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:40:34.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MyForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\MyForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\MyForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Exam17\\Forms\\MyForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:30:34.562Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AutorizationForm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\AutorizationForm.cs",
+              "RelativeDocumentMoniker": "Exam17\\Forms\\AutorizationForm.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\Forms\\AutorizationForm.cs",
+              "RelativeToolTip": "Exam17\\Forms\\AutorizationForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:55:50.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyComboBox.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyComboBox.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\My\\MyComboBox.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyComboBox.cs",
+              "RelativeToolTip": "Exam17\\UI\\My\\MyComboBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:01:25.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MyLabel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyLabel.cs",
+              "RelativeDocumentMoniker": "Exam17\\UI\\My\\MyLabel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\Exam17\\Exam17\\UI\\My\\MyLabel.cs",
+              "RelativeToolTip": "Exam17\\UI\\My\\MyLabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:01:28.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
